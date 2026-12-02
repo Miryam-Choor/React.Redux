@@ -2,7 +2,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { toggleLanguage, setFontSize, resetSettings } from './settingsSlice';
 
 /**
- * קומפוננטת Settings לניהול הגדרות התצוגה של האפליקציה (ללא theme):
+ * קומפוננטת Settings לניהול הגדרות התצוגה של האפליקציה:
  * החלפת שפה, בחירת גודל כתב (10-30px) ואיפוס ההגדרות.
  */
 export default function Settings() {
